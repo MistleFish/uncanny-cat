@@ -1,6 +1,8 @@
 # UNCANNY CAT  
 this time the CAT is UNCANNY (who'd've thought've such)  
 sister mod for https://github.com/MistleFish/uncanny-brutalist  
+(unsure about compatibility...)  
+  
 
 ![Based On!](uncannybrutalist.gif)  
 ^^semi based on this but for the cat. because duh.  
