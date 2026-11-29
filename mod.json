@@ -1,0 +1,9 @@
+{
+	"id": "uncanny_cat",
+	"packs":[
+		{
+			"path":"thiscatissooooouncanny.pck",
+			"override":true
+		}
+	]
+}

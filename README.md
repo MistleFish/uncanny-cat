@@ -1,13 +1,9 @@
 # UNCANNY CAT  
-makes the cat oh so uncanny  
-(dont tell them...)  
-
-sprites for the brutalist and its heart have been modified  
-when being sucked in the board gets a fancy new background (ah! so scairy!)  
-TODO: gameplay video.......  
+this time the CAT is UNCANNY (who'd've thought've such)  
+sister mod for https://github.com/MistleFish/uncanny-brutalist  
 
 ![Based On!](uncannybrutalist.gif)  
-^^basis of this mod. (but the cat cus i made the whole mod then realised it'd be funnier if it were the cat.)
+^^semi based on this but for the cat. because duh.  
 
 # POSSIBLE TODO:  
 add the MC having the canny cat as their head (too much work......... die)  
