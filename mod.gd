@@ -1,6 +1,6 @@
 extends Mod
 
-class_name UncannyMod
+class_name UncannyCatMod
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
